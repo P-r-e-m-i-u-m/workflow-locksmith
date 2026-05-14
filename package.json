@@ -1,0 +1,50 @@
+{
+  "name": "workflow-locksmith",
+  "version": "0.1.0",
+  "description": "Audit GitHub Actions workflows for supply-chain risks and hardening opportunities.",
+  "type": "module",
+  "bin": {
+    "workflow-locksmith": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "check": "npm run build && npm test",
+    "test": "node --test dist/*.test.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "github-actions",
+    "supply-chain-security",
+    "ci-cd",
+    "security",
+    "workflow-audit",
+    "typescript"
+  ],
+  "author": "P-r-e-m-i-u-m",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.11.1",
+    "commander": "^12.1.0",
+    "fast-glob": "^3.3.3",
+    "js-yaml": "^4.1.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "overrides": {
+    "undici": "^6.24.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,19 @@
+name: Workflow Locksmith
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: P-r-e-m-i-u-m/workflow-locksmith@v0
+        with:
+          fail-on: high

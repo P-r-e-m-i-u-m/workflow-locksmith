@@ -1,0 +1,18 @@
+name: "Workflow Locksmith"
+description: "Audit GitHub Actions workflows for supply-chain risks."
+author: "P-r-e-m-i-u-m"
+branding:
+  icon: "lock"
+  color: "gray-dark"
+inputs:
+  path:
+    description: "Path to scan."
+    required: false
+    default: "."
+  fail-on:
+    description: "Fail at or above this level: low, medium, high, critical, or never."
+    required: false
+    default: "high"
+runs:
+  using: "node20"
+  main: "dist/index.js"
