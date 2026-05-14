@@ -17,6 +17,10 @@ It helps maintainers answer one simple question:
 - non-deterministic tool installs
 - checkout credentials persisted when they may not be needed
 
+## Review Provenance
+
+This repository also runs [AI Change Passport](https://github.com/P-r-e-m-i-u-m/ai-change-passport) on pull requests to attach a signed change report for AI-assisted work. The report helps reviewers quickly see whether a PR touched workflows, dependencies, sensitive paths, or tests before merge.
+
 ## Quick Start
 
 ```bash
